@@ -112,7 +112,6 @@ body { color: #f0dcb4; font-family: system-ui, -apple-system, "Segoe UI", Roboto
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0 1.1em;
   padding: 0 16px;
   font-size: clamp(.8rem, calc(2.3 * var(--vh)), 1.35rem);
   text-align: center;
@@ -175,14 +174,12 @@ h1 {
     inset: calc(var(--alto) - var(--t) * (0.3408 + .02)) auto auto calc(50% - var(--t) * .48);
     width: calc(var(--t) * .96);
     height: calc(var(--t) * .32);
-    flex-direction: column;
-    gap: calc(var(--t) * .025);
     padding: 0;
-    font-size: calc(var(--t) * .056);
+    font-size: calc(var(--t) * .06);
   }
   .telecomando {
     --r: clamp(216px, calc((100 * var(--vh) - var(--alto) - var(--t) * 1.02) * .78), 340px);
-    left: calc(50% - var(--r) * .36);
+    left: calc(50% - var(--r) * .3);
     bottom: auto;
     top: calc(var(--alto) + var(--t) * 1.03);
   }
@@ -204,7 +201,6 @@ h1 {
   </div>
   <header class="titolo">
     <h1>Gif roulette</h1>
-    <p>La gif randomica di oggi è:</p>
   </header>
   <div class="telecomando">
     <button type="button" id="cambia">Change: cambia gif</button>
